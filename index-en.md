@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Application:** My Shopping List  
-**Last Updated:** November 18, 2025
+**Last Updated:** January 21, 2026
 
 ---
 
@@ -24,19 +24,22 @@ Your privacy is our top priority. The Application has been designed with maximum
 
 ### 3.1 Locally Stored Data
 
-The Application stores the following data **EXCLUSIVELY LOCALLY** on the user's device:
+The Application stores the following data **LOCALLY** on the user's device:
 - Names of shopping lists created by the user
 - Names of products added to lists
 - Product check status (purchased/not purchased)
 
-### 3.2 Data NOT Collected
+### 3.2 Technical Data (Firebase)
 
-The Application **DOES NOT collect, transmit, or store** the following data:
-- Personal data (name, surname, email, phone number)
-- Location data
-- Device information
-- Analytics data
-- Any other information identifying the user
+To facilitate notifications, the Application uses Google Firebase services. This may involve processing:
+- Application Instance IDs
+- Diagnostic data related to notification delivery
+
+### 3.3 Data NOT Collected
+
+The Application **DOES NOT collect** the following personal data:
+- Personal information (name, surname, email, phone number)
+- Exact location data (GPS)
 
 ---
 
@@ -44,26 +47,21 @@ The Application **DOES NOT collect, transmit, or store** the following data:
 
 ### 4.1 Purpose of Processing
 
-Locally stored data is used **exclusively** for:
+Data is used for:
 - Enabling basic application functionality (creating and managing shopping lists)
 - Maintaining list state between application sessions
-
-### 4.2 No Data Transmission
-
-All data is stored in the user's device memory (SharedPreferences) and is **never transmitted** to:
-- External servers
-- Analytics services
-- Third-party companies
-- The application developer
+- **Sending push notifications** (e.g., reminders, system messages) via the Firebase platform
 
 ---
 
 ## 5. DATA SHARING
 
-The Application **DOES NOT share** any data with third parties because:
-- It does not collect user data
-- It does not connect to the internet
-- It does not contain any tracking or analytics tools
+### 5.1 Service Providers
+
+The Application shares necessary technical data with a trusted service provider to deliver notifications:
+- **Google (Firebase Cloud Messaging):** Infrastructure provider for sending notifications. [Google Privacy Policy](https://policies.google.com/privacy)
+
+The Application **DOES NOT share** personal data or shopping list content with any other third parties for marketing purposes.
 
 ---
 
@@ -71,56 +69,42 @@ The Application **DOES NOT share** any data with third parties because:
 
 ### 6.1 Local Storage
 
-Data is stored using Android's standard mechanism (SharedPreferences), which:
-- Is protected by the Android operating system
-- Is inaccessible to other applications
-- Is automatically encrypted on devices with Android 6.0 and newer
+Your shopping lists are stored using Android's standard mechanism (SharedPreferences), which is protected by the operating system.
 
-### 6.2 No Risk of Leakage
+### 6.2 Transmission Security
 
-Since data is not transmitted over the internet, the risk of data leakage is minimal.
+Communication with Firebase servers for notification purposes is conducted over a secure, encrypted connection.
 
 ---
 
 ## 7. APPLICATION PERMISSIONS
 
-The Application **DOES NOT require** any special system permissions, such as:
-- Internet access
-- Location access
-- Contact access
-- Camera access
-- Microphone access
-- External storage access
+The Application may require the following permissions:
+- **Internet Access:** Required to communicate with Firebase services to receive notifications.
+- **Notifications (POST_NOTIFICATIONS):** Required on Android 13 and newer to display messages in the notification area.
+
+The Application **DOES NOT require** access to location, contacts, camera, or microphone.
 
 ---
 
 ## 8. USER RIGHTS
 
-### 8.1 Access to Data
+### 8.1 Access and Deletion
 
-All data is directly visible in the application in the form of shopping lists.
+All shopping list data is visible within the application. Users can delete it via the app interface or by uninstalling the Application.
 
-### 8.2 Data Deletion
+### 8.2 Managing Notifications
 
-Users can delete their data as follows:
-- **Individual products:** Click the delete button next to the product
-- **Entire lists:** Use the "Clear list" button
-- **All data:** Uninstall the application - automatically removes all data
-
-### 8.3 Data Export
-
-The Application currently does not offer data export functionality. All data is accessible only through the application interface.
+Users can disable notifications at any time in their device's system settings for this Application.
 
 ---
 
 ## 9. THIRD-PARTY SERVICES
 
-The Application **DOES NOT use** any third-party services, including:
-- Google Analytics
-- Firebase
-- Facebook SDK
-- Advertising services
-- Payment services
+The Application uses the following third-party services:
+- **Google Firebase:** For push notification delivery and technical analytics related to notification performance.
+
+The Application **DOES NOT use** Facebook SDK or external advertising services.
 
 ---
 
@@ -138,62 +122,42 @@ The Application **DOES NOT offer** in-app purchases or paid subscriptions.
 
 ## 12. CHILDREN
 
-The Application is safe for users of all ages, including children, because:
-- It does not collect any personal data
-- It does not contain advertisements
-- It does not contain content inappropriate for children
-- It does not require registration or account creation
+The Application is safe for users of all ages. It does not collect personal data from children nor contain inappropriate content.
 
 ---
 
 ## 13. CHANGES TO PRIVACY POLICY
 
-We reserve the right to update this Privacy Policy. All changes will be:
-- Published on this page
-- Marked with a new "last updated" date
-
-We recommend periodically reviewing this Policy to stay informed of any changes.
+We reserve the right to update this Privacy Policy. All changes will be published on this page.
 
 ---
 
 ## 14. CONSENT
 
-By using the "My Shopping List" application, you consent to this Privacy Policy.
-
-If you do not agree with any point of this Policy, please stop using the application.
+By using the "My Shopping List" application, you consent to this Privacy Policy, including the use of Firebase services for notifications.
 
 ---
 
 ## 15. CONTACT
 
-If you have questions about this Privacy Policy or how the Application processes data, contact us:
-
-**Email:** dynkwaldlukasz@gmail.com  
-**We respond:** Within 48 hours
+If you have questions about this Privacy Policy, contact us:
+**Email:** dynkwaldlukasz@gmail.com
 
 ---
 
 ## 16. COMPLIANCE WITH REGULATIONS
 
-This Privacy Policy complies with:
-- GDPR (General Data Protection Regulation) - European Union
-- Google Play Store policies
-- Polish data protection laws
+This Privacy Policy complies with GDPR and Google Play Store policies.
 
 ---
 
 ## SUMMARY
 
-**✅ Your data stays ONLY on your phone**  
-**✅ We DO NOT collect ANY personal data**  
-**✅ We DO NOT connect to the internet**  
-**✅ NO advertisements**  
-**✅ NO tracking**  
-**✅ Uninstallation = automatic deletion of all data**
+**✅ Your shopping lists stay on your phone** **✅ We DO NOT collect personal data (name, email)** **✅ Internet is used ONLY for notifications (Firebase)** **✅ NO advertisements** **✅ Uninstallation = deletion of list data**
 
 ---
 
-**Last Updated:** November 18, 2025
+**Last Updated:** January 21, 2026
 
 ---
 
