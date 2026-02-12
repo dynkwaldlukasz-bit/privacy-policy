@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Application:** My Shopping List  
-**Last Updated:** January 21, 2026
+**Last Updated:** February 12, 2026
 
 ---
 
@@ -103,6 +103,7 @@ Users can disable notifications at any time in their device's system settings fo
 
 The Application uses the following third-party services:
 - **Google Firebase:** For push notification delivery and technical analytics related to notification performance.
+- **Suppi.pl:** The Application may contain a link to the Suppi.pl service to allow for voluntary support of the creator. Interaction with this service takes place via a web browser and is subject to the Suppi.pl privacy policy.
 
 The Application **DOES NOT use** Facebook SDK or external advertising services.
 
@@ -116,7 +117,7 @@ The Application **DOES NOT contain** advertisements.
 
 ## 11. IN-APP PURCHASES
 
-The Application **DOES NOT offer** in-app purchases or paid subscriptions.
+The Application **DOES NOT offer** in-app purchases or paid subscriptions via Google Play Store. Voluntary support via Suppi.pl is optional and handled externally.
 
 ---
 
@@ -153,12 +154,8 @@ This Privacy Policy complies with GDPR and Google Play Store policies.
 
 ## SUMMARY
 
-**✅ Your shopping lists stay on your phone** **✅ We DO NOT collect personal data (name, email)** **✅ Internet is used ONLY for notifications (Firebase)** **✅ NO advertisements** **✅ Uninstallation = deletion of list data**
+**✅ Your shopping lists stay on your phone** **✅ We DO NOT collect personal data (name, email)** **✅ Internet is used ONLY for notifications (Firebase) and optional support (Suppi)** **✅ NO advertisements** **✅ Uninstallation = deletion of list data**
 
 ---
 
 **Last Updated:** January 21, 2026
-
----
-
-*This Privacy Policy was created for the "My Shopping List" application available on Google Play Store.*
