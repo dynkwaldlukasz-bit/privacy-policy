@@ -1,7 +1,7 @@
 # Polityka Prywatności
 
 **Aplikacja:** Moja Lista Zakupów  
-**Data ostatniej aktualizacji:** 21 stycznia 2026
+**Data ostatniej aktualizacji:** 12 lutego 2026
 
 ---
 
@@ -103,6 +103,7 @@ Użytkownik może w każdej chwili wyłączyć powiadomienia w ustawieniach syst
 
 Aplikacja wykorzystuje następujące usługi stron trzecich:
 - **Google Firebase:** Do obsługi powiadomień push oraz analityki technicznej związanej z dostarczalnością powiadomień.
+- **Suppi.pl:** Aplikacja może zawierać odnośnik do serwisu Suppi.pl umożliwiający dobrowolne wsparcie twórcy. Interakcja z tym serwisem odbywa się za pośrednictwem przeglądarki internetowej i podlega polityce prywatności Suppi.pl.
 
 Aplikacja **NIE wykorzystuje** Facebook SDK ani zewnętrznych usług reklamowych.
 
@@ -116,7 +117,7 @@ Aplikacja **NIE zawiera** reklam.
 
 ## 11. ZAKUPY W APLIKACJI
 
-Aplikacja **NIE oferuje** zakupów w aplikacji ani płatnych subskrypcji.
+Aplikacja **NIE oferuje** zakupów wewnątrz aplikacji (In-App Purchases) ani płatnych subskrypcji przez sklep Google Play. Dobrowolne wsparcie przez Suppi.pl jest opcjonalne i realizowane zewnętrznie.
 
 ---
 
@@ -153,8 +154,8 @@ Niniejsza Polityka Prywatności jest zgodna z RODO oraz politykami Google Play S
 
 ## PODSUMOWANIE
 
-**✅ Twoje listy zakupów pozostają na Twoim telefonie** **✅ NIE zbieramy danych osobowych (imię, email)** **✅ Używamy internetu TYLKO do powiadomień (Firebase)** **✅ NIE ma reklam** **✅ Odinstalowanie = usunięcie danych list**
+**✅ Twoje listy zakupów pozostają na Twoim telefonie** **✅ NIE zbieramy danych osobowych (imię, email)** **✅ Używamy internetu TYLKO do powiadomień (Firebase) i opcjonalnego wsparcia (Suppi)** **✅ NIE ma reklam** **✅ Odinstalowanie = usunięcie danych list**
 
 ---
 
-**Ostatnia aktualizacja:** 21 stycznia 2026
+**Ostatnia aktualizacja:** 12 lutego 2026
